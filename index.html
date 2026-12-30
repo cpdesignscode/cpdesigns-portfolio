@@ -2129,6 +2129,13 @@
       .fs-more summary:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
       .fs-chev { margin-left: auto; flex: 0 0 auto; display: inline-flex; color: var(--accent-text); transition: transform .16s ease; }
       .fs-more[open] .fs-chev { transform: rotate(180deg); }
+      .fs-close, .fs-more[open] .fs-open { display: none; }
+      .fs-more[open] .fs-close { display: inline; }
+      .fs-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+      .fs-title a { color: inherit; text-decoration: none; }
+      .fs-title a:hover { text-decoration: underline; text-decoration-color: var(--accent-text); text-underline-offset: 4px; }
+      .fs-title a:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
+      .foot-nav .foot-sitemap { padding-bottom: 30px; }
       .fs-badge { flex: 0 0 auto; font-family: "IBM Plex Mono", monospace; font-size: .58rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-text); background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 999px; padding: 2px 7px; line-height: 1.5; white-space: nowrap; }
       .fs-list a.soon { flex-wrap: wrap; row-gap: 3px; }
       @media (max-width: 1024px) {
@@ -2705,7 +2712,8 @@
         </div>
       </div>
       <div class="wrap">
-        <nav class="foot-sitemap" aria-label="Sitemap">
+        <nav class="foot-nav" aria-label="Sitemap">
+        <div class="foot-sitemap">
           <div class="fs-col">
             <div class="fs-head"><h4 aria-label="Work: Product, 8 case studies"><span class="fs-eyebrow" aria-hidden="true">Work</span><span class="fs-title" aria-hidden="true">Product</span></h4><span class="fs-count" aria-hidden="true">8</span></div>
             <ul class="fs-list">
@@ -2713,11 +2721,16 @@
               <li><a href="#/work/pulse">Pulse<span class="fs-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="#/work/events365">Events365<span class="fs-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="#/work/xtravity">Xtravity<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/360-ride">360 Ride<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/neo-group">Neo Group<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/joytrails">Joytrails<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/lumi">Lumi<span class="fs-arrow" aria-hidden="true">→</span></a></li>
             </ul>
+            <details class="fs-more">
+              <summary><span class="fs-open">View More<span class="fs-sr"> in Product</span></span><span class="fs-close">View Less<span class="fs-sr"> in Product</span></span><span class="fs-chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <ul class="fs-list">
+                <li><a href="#/work/360-ride">360 Ride<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/neo-group">Neo Group<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/joytrails">Joytrails<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/lumi">Lumi<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              </ul>
+            </details>
           </div>
           <div class="fs-col">
             <div class="fs-head"><h4 aria-label="Creative Practice: Brand, 13 case studies"><span class="fs-eyebrow" aria-hidden="true">Creative Practice</span><span class="fs-title" aria-hidden="true">Brand</span></h4><span class="fs-count" aria-hidden="true">13</span></div>
@@ -2726,31 +2739,23 @@
               <li><a href="#/work/cuppa">Cuppa<span class="fs-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="#/work/loom">Loom<span class="fs-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="#/work/formfield">Formfield<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/motive">Motive<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/ampera">Ampera<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/himalaya">Himalaya<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/arvo">Arvo<span class="fs-arrow" aria-hidden="true">→</span></a></li>
             </ul>
             <details class="fs-more">
-              <summary>More Brand Work<span class="fs-chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <summary><span class="fs-open">View More<span class="fs-sr"> in Brand</span></span><span class="fs-close">View Less<span class="fs-sr"> in Brand</span></span><span class="fs-chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
               <ul class="fs-list">
-              <li><a href="#/work/cowrkx">Cowrkx<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/primark">Primark<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/jockey">Jockey<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/metricstream">MetricStream<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/n9-resil">N9 / Resil<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/motive">Motive<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/ampera">Ampera<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/himalaya">Himalaya<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/arvo">Arvo<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/cowrkx">Cowrkx<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/primark">Primark<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/jockey">Jockey<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/metricstream">MetricStream<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/n9-resil">N9 / Resil<span class="fs-arrow" aria-hidden="true">→</span></a></li>
               </ul>
             </details>
-            <div class="fs-sub">
-              <p class="fs-sub-label">Browse By Category</p>
-              <ul class="fs-list">
-                <li><a class="fs-cat" href="#/work/category/branding">Branding<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-                <li><a class="fs-cat" href="#/work/category/campaigns">Campaigns<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-                <li><a class="fs-cat" href="#/work/category/social-digital">Social / Digital<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              </ul>
-            </div>
           </div>
-                    <div class="fs-col">
+          <div class="fs-col">
             <div class="fs-head"><h4 aria-label="Creative Practice: Video and Motion, 4 case studies"><span class="fs-eyebrow" aria-hidden="true">Creative Practice</span><span class="fs-title" aria-hidden="true">Video &amp; Motion</span></h4><span class="fs-count" aria-hidden="true">4</span></div>
             <ul class="fs-list">
               <li><a href="#/work/crep-protect">Crep Protect<span class="fs-arrow" aria-hidden="true">→</span></a></li>
@@ -2758,21 +2763,84 @@
               <li><a href="#/work/come-together">Come Together<span class="fs-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="#/work/aayirathil-oruvan">Aayirathil Oruvan<span class="fs-arrow" aria-hidden="true">→</span></a></li>
             </ul>
-            <div class="fs-sub">
-              <div class="fs-head"><h4 aria-label="Creative Practice: 3D, 2 case studies"><span class="fs-eyebrow" aria-hidden="true">Creative Practice</span><span class="fs-title" aria-hidden="true">3D</span></h4><span class="fs-count" aria-hidden="true">2</span></div>
-              <ul class="fs-list">
-              <li><a href="#/work/ray-ban-meta">Ray-Ban Meta<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              <li><a href="#/work/real-time-rendering">The Integration of Real-Time Rendering Technologies<span class="fs-arrow" aria-hidden="true">→</span></a></li>
-              </ul>
-            </div>
           </div>
-<div class="fs-col">
-            <div class="fs-head"><h4 aria-label="Navigate: Site"><span class="fs-eyebrow" aria-hidden="true">Navigate</span><span class="fs-title" aria-hidden="true">Site</span></h4><span class="fs-count" aria-hidden="true">5</span></div>
+          <div class="fs-col">
+            <div class="fs-head"><h4 aria-label="Navigate: Site"><span class="fs-eyebrow" aria-hidden="true">Navigate</span><span class="fs-title" aria-hidden="true">Site</span></h4><span class="fs-count" aria-hidden="true">4</span></div>
             <ul class="fs-list">
               <li><a href="#top">Home<span class="fs-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="#about">About Me<span class="fs-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="#work">Work<span class="fs-arrow" aria-hidden="true">→</span></a></li>
               <li><a href="#contact">Contact<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-sitemap">
+          <div class="fs-col">
+            <div class="fs-head"><h4><span class="fs-eyebrow">Browse By Category</span><span class="fs-title"><a href="#/work/category/branding">Branding</a></span></h4><span class="fs-count" aria-hidden="true">13</span></div>
+            <ul class="fs-list">
+              <li><a href="#/work/kite">Kite<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              <li><a href="#/work/cuppa">Cuppa<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              <li><a href="#/work/loom">Loom<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              <li><a href="#/work/formfield">Formfield<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+            </ul>
+            <details class="fs-more">
+              <summary><span class="fs-open">View More<span class="fs-sr"> in Branding</span></span><span class="fs-close">View Less<span class="fs-sr"> in Branding</span></span><span class="fs-chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <ul class="fs-list">
+                <li><a href="#/work/motive">Motive<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/ampera">Ampera<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/himalaya">Himalaya<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/arvo">Arvo<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/cowrkx">Cowrkx<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/primark">Primark<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/jockey">Jockey<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/metricstream">MetricStream<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/n9-resil">N9 / Resil<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              </ul>
+            </details>
+          </div>
+          <div class="fs-col">
+            <div class="fs-head"><h4><span class="fs-eyebrow">Browse By Category</span><span class="fs-title"><a href="#/work/category/campaigns">Campaigns</a></span></h4><span class="fs-count" aria-hidden="true">10</span></div>
+            <ul class="fs-list">
+              <li><a href="#/work/kite/advertising">Kite<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              <li><a href="#/work/cuppa/advertising">Cuppa<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              <li><a href="#/work/loom/advertising">Loom<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              <li><a href="#/work/formfield/advertising">Formfield<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+            </ul>
+            <details class="fs-more">
+              <summary><span class="fs-open">View More<span class="fs-sr"> in Campaigns</span></span><span class="fs-close">View Less<span class="fs-sr"> in Campaigns</span></span><span class="fs-chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <ul class="fs-list">
+                <li><a href="#/work/motive/advertising">Motive<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/ampera/advertising">Ampera<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/himalaya/advertising">Himalaya<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/arvo">Arvo<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/primark">Primark<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/jockey">Jockey<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              </ul>
+            </details>
+          </div>
+          <div class="fs-col">
+            <div class="fs-head"><h4><span class="fs-eyebrow">Browse By Category</span><span class="fs-title"><a href="#/work/category/social-digital">Social / Digital</a></span></h4><span class="fs-count" aria-hidden="true">8</span></div>
+            <ul class="fs-list">
+              <li><a href="#/work/kite/social-media">Kite<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              <li><a href="#/work/cuppa/social-media">Cuppa<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              <li><a href="#/work/loom/social-media">Loom<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              <li><a href="#/work/formfield/social-media">Formfield<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+            </ul>
+            <details class="fs-more">
+              <summary><span class="fs-open">View More<span class="fs-sr"> in Social / Digital</span></span><span class="fs-close">View Less<span class="fs-sr"> in Social / Digital</span></span><span class="fs-chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+              <ul class="fs-list">
+                <li><a href="#/work/motive/social-media">Motive<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/ampera/social-media">Ampera<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/himalaya/social-media">Himalaya<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+                <li><a href="#/work/primark">Primark<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              </ul>
+            </details>
+          </div>
+          <div class="fs-col">
+            <div class="fs-head"><h4 aria-label="Creative Practice: 3D, 2 case studies"><span class="fs-eyebrow" aria-hidden="true">Creative Practice</span><span class="fs-title" aria-hidden="true">3D</span></h4><span class="fs-count" aria-hidden="true">2</span></div>
+            <ul class="fs-list">
+              <li><a href="#/work/ray-ban-meta">Ray-Ban Meta<span class="fs-arrow" aria-hidden="true">→</span></a></li>
+              <li><a href="#/work/real-time-rendering">The Integration of Real-Time Rendering Technologies<span class="fs-arrow" aria-hidden="true">→</span></a></li>
             </ul>
             <div class="fs-sub">
               <p class="fs-sub-label">Document</p>
@@ -2781,6 +2849,7 @@
               </ul>
             </div>
           </div>
+        </div>
         </nav>
       </div>
       <div class="wrap foot-in">
@@ -5695,7 +5764,7 @@
       /* ---------- Category index pages (sitemap structure) ---------- */
       var CATS = {
         "product": { title: "UX/UI and Product Design Case Studies, London Designer", desc: "Apps, dashboards and websites by London product designer Christopher P. Michael, including PRISM, a wealth platform, and PULSE, a retail tracker.", h: "Product", lede: "Products and product systems, designed end-to-end: flagship concepts, shipped tools and client UX/UI work.", list: ["prism", "pulse", "lumi", "events365", "xtravity", "360-ride", "neo-group", "joytrails"] },
-        "branding": { title: "Brand Identity Design Portfolio, London Designer", desc: "Logos, brand guidelines, packaging and signs by London brand designer Christopher P. Michael. Seven complete identities, plus agency work.", h: "Branding", lede: "Identity systems and the guidelines that hold them together. Campaign adaptation inside global brand systems. Brand work at environmental scale, and print systems rolled across categories. This is the brand strand of Creative Practice. It includes the complete brand guidelines documents for KITE, CUPPA, LOOM, FORMFIELD, MOTIVE and AMPERA.", list: ["kite", "cuppa", "loom", "formfield", "motive", "ampera", "himalaya", "arvo", "cowrkx", "primark", "jockey", "metricstream", "n9-resil"] },
+        "branding": { title: "Brand Identity Design Portfolio, London Designer", desc: "Logos, brand guidelines, packaging and signs by London brand designer Christopher P. Michael. Eight complete identities, plus agency work.", h: "Branding", lede: "Identity systems and the guidelines that hold them together. Campaign adaptation inside global brand systems. Brand work at environmental scale, and print systems rolled across categories. This is the brand strand of Creative Practice. It includes the complete brand guidelines documents for KITE, CUPPA, LOOM, FORMFIELD, MOTIVE, AMPERA, HIMALAYA and ARVO.", list: ["kite", "cuppa", "loom", "formfield", "motive", "ampera", "himalaya", "arvo", "cowrkx", "primark", "jockey", "metricstream", "n9-resil"] },
         "campaigns": { title: "Campaign Design: Ads, Email and Landing Pages", desc: "Advertising, email and landing page design for seven brands, by London graphic and digital designer Christopher P. Michael.", h: "Campaigns", lede: "Campaign design across channels. Each of the seven brand campaigns opens at its Advertising section, with carousel cards, emails, a landing page and the campaign document after it. Arvo, Primark and Jockey follow.", list: ["kite", "cuppa", "loom", "formfield", "motive", "ampera", "himalaya", "arvo", "primark", "jockey"], pic: { brands: ["kite", "cuppa", "loom", "formfield", "motive", "ampera", "himalaya"], suffix: "-ad-1-problem-4x5.jpg", section: "advertising", tag: "Advertising", desc: "Advertising in 4:5 and 9:16, five carousel cards, six emails, a landing page and the campaign document." } },
         "social-digital": { title: "Social Media Design Portfolio, London Designer", desc: "Social posts, stories and carousels designed as part of complete brand systems, by London digital designer Christopher P. Michael.", h: "Social / Digital", lede: "Social creative for the seven brands, each set opening at its Social media section, with email, marketplace and web work in the case studies behind them. Primark follows.", list: ["kite", "cuppa", "loom", "formfield", "motive", "ampera", "himalaya", "primark"], pic: { brands: ["kite", "cuppa", "loom", "formfield", "motive", "ampera", "himalaya"], suffix: "-post-01.jpg", section: "social-media", tag: "Social media", desc: "Feed posts, stories, reel covers, highlights, a profile icon and a Facebook cover." } },
         "motion-graphics": { title: "Video & Motion Portfolio: Commercials, Brand Films, Titles and Lyric Video", desc: "Commercials, brand films, titles and a lyric video by London designer Christopher P. Michael, including Crep Protect, eBay Fresh, Come Together and Aayirathil Oruvan.", h: "Video & Motion", lede: "Commercials, brand films, titles and lyric video. The films are Crep Protect, eBay Fresh, Come Together and Aayirathil Oruvan.", list: ["crep-protect", "ebay-fresh", "come-together", "aayirathil-oruvan"] },
